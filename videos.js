@@ -13,13 +13,12 @@
 */
 
 window.LESSONS = [
- {
-    title: "Nova aula",
-    description: "Vídeo da nova aula de programação.",
-    youtubeId: "3kiqniN6rII"
-}
+    {
+        title: "Nova aula",
+        description: "Vídeo da nova aula de programação.",
+        youtubeId: "3kiqniN6rII"
+    }
 ];
-
 /*
   Para adicionar mais aulas, separa cada bloco por uma vírgula:
   {
