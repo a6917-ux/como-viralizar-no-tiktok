@@ -13,13 +13,13 @@
 */
 window.LESSONS = [
   {
-    title: "como viralizar no tiktok",
-    description: "como viralizar no tiktok.",
+    title: "Como viralizar no TikTok",
+    description: "Aprende como viralizar no TikTok.",
     youtubeId: "3kiqinN6rII"
   },
   {
-    title: "Aula 2 - Primeiros passos",
-    description: "Aprende nesta segunda aula.",
+    title: "Aula 2 - Nova aula",
+    description: "Assiste à segunda aula.",
     youtubeId: "AeT8jJGBUnE"
   }
 ];
