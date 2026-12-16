@@ -14,7 +14,7 @@
 
 window.LESSONS = [
   {  
-    title: "A minha primeira aula",
+    title: "Como viralizar no tiktok"
     description: "Nesta aula vais aprender os primeiros passos da programação.",
     youtubeId: "Z3Ua-hxiW5k"
   }
