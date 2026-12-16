@@ -11,7 +11,6 @@
   Só quem tiver acesso à tua conta de alojamento/código consegue publicar alterações.
   Não coloques palavras-passe, dados pessoais ou informações privadas neste ficheiro.
 */
-
 window.LESSONS = [
     {
         title: "Nova aula",
