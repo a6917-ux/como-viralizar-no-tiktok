@@ -15,7 +15,7 @@ window.LESSONS = [
   {
     title: "Como viralizar no TikTok",
     description: "Aprende como viralizar no TikTok.",
-    youtubeId: "3kiqniN6rII"
+    youtubeId: "MAC0vdCK6ns"
   },
   {
     title: "Aula 2 - Nova aula",
