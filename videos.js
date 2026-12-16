@@ -12,11 +12,16 @@
   Não coloques palavras-passe, dados pessoais ou informações privadas neste ficheiro.
 */
 window.LESSONS = [
-    {
-        title: "como viralizar no tiktok",
-        description: "como viralizar no tiktok.",
-        youtubeId: "3kiqniN6rII"
-    }
+  {
+    title: "como viralizar no tiktok",
+    description: "como viralizar no tiktok.",
+    youtubeId: "3kiqinN6rII"
+  },
+  {
+    title: "Aula 2 - Primeiros passos",
+    description: "Aprende nesta segunda aula.",
+    youtubeId: "AeT8jJGBUnE"
+  }
 ];
 /*
   Para adicionar mais aulas, separa cada bloco por uma vírgula:
