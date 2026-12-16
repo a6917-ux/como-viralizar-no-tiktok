@@ -13,11 +13,11 @@
 */
 
 window.LESSONS = [
-  {  
-   title: "Nova aula",
+ {
+    title: "Nova aula",
     description: "Vídeo da nova aula de programação.",
     youtubeId: "3kiqniN6rII"
-  }
+}
 ];
 
 /*
