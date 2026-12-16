@@ -16,7 +16,7 @@ window.LESSONS = [
   {  
     title: "A minha primeira aula",
     description: "Nesta aula vais aprender os primeiros passos da programação.",
-    youtubeId: "ABC123xyz"
+    youtubeId: "Z3Ua-hxiW5k"
   }
 ];
 
