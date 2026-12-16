@@ -13,8 +13,8 @@
 */
 window.LESSONS = [
     {
-        title: "Nova aula",
-        description: "Vídeo da nova aula de programação.",
+        title: "como viralizar no tiktok",
+        description: "como viralizar no tiktok.",
         youtubeId: "3kiqniN6rII"
     }
 ];
