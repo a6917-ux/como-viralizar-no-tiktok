@@ -13,10 +13,10 @@
 */
 
 window.LESSONS = [
-  {
-    title: "Bem-vindo ao curso",
-    description: "Esta é uma aula de exemplo. Substitui o ID de exemplo pelo ID de um vídeo teu no YouTube e escreve aqui o resumo da aula.",
-    youtubeId: ""
+  {  
+    title: "A minha primeira aula",
+    description: "Nesta aula vais aprender os primeiros passos da programação.",
+    youtubeId: "ABC123xyz"
   }
 ];
 
