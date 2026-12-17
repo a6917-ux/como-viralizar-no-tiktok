@@ -18,7 +18,7 @@ window.LESSONS = [
     youtubeId: "MAC0vdCK6ns"
   },
   {
-    title: "Aula 2 - Nova aula",
+    title: "Aula 2",
     description: "Assiste à segunda aula.",
     youtubeId: "AeT8jJGBUnE"
   }
